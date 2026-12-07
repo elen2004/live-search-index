@@ -1,0 +1,12 @@
+[project]
+name = "live-search-index"
+version = "1.0.0"
+description = "In-process live search index with copy-on-write snapshots (readers-writers)"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
